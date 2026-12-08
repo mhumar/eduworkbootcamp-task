@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Biodata & Portofolio (Semantic HTML)</title>
+    <!-- Memuat Tailwind CSS untuk tata letak modern & responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", Arial, sans-serif;
+        background-color: #ffffff;
+        color: #1f2937;
+      }
+      .section-divider {
+        border-bottom: 2px solid #9ca3af;
+      }
+      .classic-btn {
+        background-color: #f3f4f6;
+        border: 1px solid #9ca3af;
+        padding: 4px 12px;
+        font-size: 0.85rem;
+        color: #111827;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+      .classic-btn:hover {
+        background-color: #e5e7eb;
+      }
+    </style>
+  </head>
+  <body class="antialiased">
+    <!-- Container Utama -->
+    <div class="max-w-5xl mx-auto bg-white">
+      <!-- =========================================================
+             SECTION 1: HEADER & NAVIGASI SEMANTIK (<header> & <nav>)
+             ========================================================= -->
+      <header
+        class="section-divider py-4 px-6 flex justify-between items-center"
+      >
+        <a href="#" class="font-medium text-gray-800 hover:underline">Brand</a>
+        <nav
+          aria-label="Navigasi Utama"
+          class="space-x-5 text-sm text-gray-700"
+        >
+          <a href="#header" class="hover:text-black hover:underline">Header</a>
+          <a href="#biodata" class="hover:text-black hover:underline"
+            >Biodata</a
+          >
+          <a href="#portofolio" class="hover:text-black hover:underline"
+            >Portofolio</a
+          >
+        </nav>
+      </header>
+
+      <!-- Konten Utama Halaman (<main>) -->
+      <main>
+        <!-- =========================================================
+                 SECTION 2: HERO / PERKENALAN (<section>)
+                 ========================================================= -->
+        <section
+          id="header"
+          class="section-divider p-6 md:p-8 flex flex-col md:flex-row items-center gap-6"
+        >
+          <!-- Kolom Kiri: Teks & Tombol -->
+          <div class="w-full md:w-1/2 text-left">
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
+              Selamat Datang di Website Saya
+            </h1>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed">
+              Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks
+              seperti ini.
+            </p>
+            <a href="#biodata" class="classic-btn inline-block rounded-sm">
+              Pelajari Lebih Lanjut
+            </a>
+          </div>
+
+          <!-- Kolom Kanan: Gambar Placeholder 600 x 400 -->
+          <figure class="w-full md:w-1/2 flex justify-center md:justify-end">
+            <img
+              src="https://placehold.co/600x400/d9d9d9/737373?text=600+%C3%97+400"
+              alt="Gambar Hero 600x400"
+              class="w-full max-w-[600px] h-auto border border-gray-300"
+              onerror="
+                this.src =
+                  'https://placehold.co/600x400/e5e7eb/6b7280?text=600+x+400'
+              "
+            />
+          </figure>
+        </section>
+
+        <!-- =========================================================
+                 SECTION 3: BIODATA / ABOUT ME DENGAN 6 BOX (<section> & <dl>)
+                 ========================================================= -->
+        <section id="biodata" class="section-divider py-8 px-6">
+          <div class="text-center mb-6">
+            <h2 class="text-2xl font-bold text-gray-900 mb-1">About Me</h2>
+            <p class="text-xs text-gray-500">
+              A brief introduction about myself
+            </p>
+          </div>
+
+          <!-- Grid 6 Box Biodata menggunakan <dl> (Description List) -->
+          <dl class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div
+              class="bg-gray-100 border border-gray-200 p-4 text-center rounded-sm"
+            >
+              <dt class="font-semibold text-sm text-gray-800">Full Name</dt>
+              <!-- <dd class="text-xs text-gray-500 mt-1">Nama Lengkap Kamu</dd> -->
+            </div>
+            <div
+              class="bg-gray-100 border border-gray-200 p-4 text-center rounded-sm"
+            >
+              <dt class="font-semibold text-sm text-gray-800">Education</dt>
+              <!-- <dd class="text-xs text-gray-500 mt-1">S1 Teknik Informatika</dd> -->
+            </div>
+            <div
+              class="bg-gray-100 border border-gray-200 p-4 text-center rounded-sm"
+            >
+              <dt class="font-semibold text-sm text-gray-800">Pekerjaan</dt>
+              <!-- <dd class="text-xs text-gray-500 mt-1">
+                Web Developer / Mahasiswa
+              </dd> -->
+            </div>
+            <div
+              class="bg-gray-100 border border-gray-200 p-4 text-center rounded-sm"
+            >
+              <dt class="font-semibold text-sm text-gray-800">Contact</dt>
+              <!-- <dd class="text-xs text-gray-500 mt-1">email@contoh.com</dd> -->
+            </div>
+            <div
+              class="bg-gray-100 border border-gray-200 p-4 text-center rounded-sm"
+            >
+              <dt class="font-semibold text-sm text-gray-800">Hobi</dt>
+              <!-- <dd class="text-xs text-gray-500 mt-1">
+                Coding, Membaca, Desain
+              </dd> -->
+            </div>
+            <div
+              class="bg-gray-100 border border-gray-200 p-4 text-center rounded-sm"
+            >
+              <dt class="font-semibold text-sm text-gray-800">Alamat</dt>
+              <!-- <dd class="text-xs text-gray-500 mt-1">Jakarta, Indonesia</dd> -->
+            </div>
+          </dl>
+        </section>
+
+        <!-- =========================================================
+                 SECTION 4: PORTOFOLIO (<section> & <article>)
+                 ========================================================= -->
+        <section id="portofolio" class="py-8 px-6 mb-6">
+          <h2 class="text-2xl font-bold text-gray-900 text-center mb-6">
+            Portofolio
+          </h2>
+
+          <!-- 3 Kartu Proyek menggunakan <article> -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Proyek 1 -->
+            <article class="border border-gray-400 p-3 text-center">
+              <img
+                src="https://placehold.co/350x200/cccccc/737373?text=350+%C3%97+200"
+                alt="Proyek 1"
+                class="w-full h-auto mb-3 border border-gray-300"
+              />
+              <h3 class="font-bold text-sm text-gray-900 mb-1">Proyek 1</h3>
+              <p class="text-xs text-gray-600">Deskripsi proyek 1.</p>
+            </article>
+
+            <!-- Proyek 2 -->
+            <article class="border border-gray-400 p-3 text-center">
+              <img
+                src="https://placehold.co/350x200/cccccc/737373?text=350+%C3%97+200"
+                alt="Proyek 2"
+                class="w-full h-auto mb-3 border border-gray-300"
+              />
+              <h3 class="font-bold text-sm text-gray-900 mb-1">Proyek 2</h3>
+              <p class="text-xs text-gray-600">Deskripsi proyek 2.</p>
+            </article>
+
+            <!-- Proyek 3 -->
+            <article class="border border-gray-400 p-3 text-center">
+              <img
+                src="https://placehold.co/350x200/cccccc/737373?text=350+%C3%97+200"
+                alt="Proyek 3"
+                class="w-full h-auto mb-3 border border-gray-300"
+              />
+              <h3 class="font-bold text-sm text-gray-900 mb-1">Proyek 3</h3>
+              <p class="text-xs text-gray-600">Deskripsi proyek 3.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
