@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="bootstrap-5.3.9-dist\css\bootstrap.min.css" rel="stylesheet">
+  <title>Document</title>
+</head>
+
+<body class="bg-body-tertiary text-dark py-3 py-md-4 px-2 px-md-3">
+  <div class="container bg-white border rounded-4 px-0 overflow-hidden shadow-sm">
+    <!-- 1. NAVBAR RESPONSIF (Dark Elegan & Netral) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 py-3">
+      <div class="container-fluid px-0">
+        <a class="navbar-brand fw-bold fs-4 d-flex align-items-center gap-2" href="#">
+          <span class="badge bg-primary text-white rounded-3 px-2 py-1 fs-6">MAR</span>
+          <span>Profile</span>
+        </a>
+        <!-- Tombol Hamburger Mobile/Tablet -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav gap-lg-3 mt-2 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#header">Header</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#biodata">Biodata</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#portofolio">Portofolio</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- 2. HERO SECTION (Putih Bersih dengan Satu Aksen Utama) -->
+    <section id="header" class="p-4 p-md-5 bg-white border-bottom">
+      <div class="row align-items-center gy-4">
+        <!-- Kolom Kiri: Teks Perkenalan -->
+        <div class="col-12 col-lg-7 text-center text-lg-start">
+          <span
+            class="badge bg-primary-subtle text-primary border border-primary-subtle fw-semibold px-3 py-2 rounded-pill mb-3">
+            <i class="bi bi-code-slash me-1"></i> Web Developer & Cyber Security Enthusiast
+          </span>
+          <h1 class="display-6 fw-bold text-dark mb-3">
+            Selamat Datang di <span class="text-primary">Profilku</span>
+          </h1>
+          <p class="text-secondary fs-6 mb-4">
+            Halo! Nama saya <strong class="text-dark">Muh. Umar Yusuf</strong>. Saya memiliki minat di
+            bidang pengembangan aplikasi web dan pengujian keamanan aplikasi
+            (<em>Penetration Testing</em> & <em>Bug Bounty</em>).
+          </p>
+          <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+            <a href="#biodata" class="btn btn-primary px-4 py-2 fw-semibold">
+              Tentang Saya <i class="bi bi-arrow-down-short"></i>
+            </a>
+            <!-- Tombol Pemicu Popup Modal Kontak -->
+            <button type="button" class="btn btn-outline-dark px-4 py-2 fw-semibold" data-bs-toggle="modal"
+              data-bs-target="#modalKontak">
+              <i class="bi bi-envelope me-1"></i> Hubungi Saya
+            </button>
+          </div>
+        </div>
+        <!-- Kolom Kanan: Foto Profil -->
+        <div class="col-12 col-lg-5 d-flex justify-content-center">
+          <div class="ratio ratio-1x1 w-75">
+            <img src="img/umar.png" alt="Foto Profil Muh. Umar Yusuf"
+              class="img-fluid rounded-4 object-fit-cover border shadow-sm"
+              onerror="this.src='https://placehold.co/400x400/212529/ffffff?text=Muh.+Umar+Yusuf'">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 3. BIODATA / ABOUT ME (Seragam & Lembut) -->
+    <section id="biodata" class="p-4 p-md-5 bg-body-tertiary border-bottom">
+      <div class="text-center mb-4">
+        <span class="badge bg-white text-secondary border px-3 py-1 rounded-pill mb-2">Tabe! Sekedar Info</span>
+        <h2 class="fw-bold text-dark">About Me</h2>
+        <p class="text-secondary">Informasi singkat mengenai latar belakang dan keahlian saya</p>
+      </div>
+
+      <div class="row g-3">
+        <!-- Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border h-100 p-3 text-center rounded-3 shadow-sm">
+            <div class="text-primary fw-bold small text-uppercase mb-1"><i class="bi bi-person-fill me-1"></i> Full Name
+            </div>
+            <div class="text-dark fw-semibold">Muh. Umar Yusuf</div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border h-100 p-3 text-center rounded-3 shadow-sm">
+            <div class="text-primary fw-bold small text-uppercase mb-1"><i class="bi bi-mortarboard-fill me-1"></i>
+              Education</div>
+            <div class="text-dark fw-semibold">D3 Sistem Informasi</div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border h-100 p-3 text-center rounded-3 shadow-sm">
+            <div class="text-primary fw-bold small text-uppercase mb-1"><i class="bi bi-briefcase-fill me-1"></i> Fokus
+              Keahlian</div>
+            <div class="text-dark fw-semibold">Web Dev & Cyber Security</div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border h-100 p-3 text-center rounded-3 shadow-sm">
+            <div class="text-primary fw-bold small text-uppercase mb-1"><i class="bi bi-envelope-fill me-1"></i> Contact
+            </div>
+            <div class="text-dark fw-semibold">umaryusuf@example.com</div>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border h-100 p-3 text-center rounded-3 shadow-sm">
+            <div class="text-primary fw-bold small text-uppercase mb-1"><i class="bi bi-controller me-1"></i> Hobi</div>
+            <div class="text-dark fw-semibold">Bug Hunting, Coding, Music</div>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border h-100 p-3 text-center rounded-3 shadow-sm">
+            <div class="text-primary fw-bold small text-uppercase mb-1"><i class="bi bi-geo-alt-fill me-1"></i> Alamat
+            </div>
+            <div class="text-dark fw-semibold">Bone, Sulawesi Selatan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 4. PORTOFOLIO SECTION (Konsisten & Rapi) -->
+    <section id="portofolio" class="p-4 p-md-5 bg-white">
+      <div class="text-center mb-4">
+        <span
+          class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-1 rounded-pill mb-2 fw-semibold">Karya
+          & Pengalaman</span>
+        <h2 class="fw-bold text-dark">Portofolio</h2>
+        <p class="text-secondary">Klik tombol detail pada masing-masing proyek untuk melihat informasi lengkap</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Proyek 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border shadow-sm h-100 rounded-4 overflow-hidden">
+            <div class="ratio ratio-16x9">
+              <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=600&q=80"
+                class="card-img-top object-fit-cover" alt="Web Pentest Lab"
+                onerror="this.src='https://placehold.co/400x225/212529/ffffff?text=Web+Pentest+Lab'">
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-body-secondary text-dark align-self-start mb-2">Security Lab</span>
+              <h5 class="card-title fw-bold text-dark">Web Application Penetration Testing Lab</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Pengujian keamanan aplikasi web di lingkungan lab menggunakan Burp Suite, SQLMap, dan Dirsearch.
+              </p>
+              <button type="button" class="btn btn-outline-primary btn-sm w-100 mt-3 py-2 fw-semibold"
+                data-bs-toggle="modal" data-bs-target="#modalProyek1">
+                <i class="bi bi-eye me-1"></i> Lihat Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border shadow-sm h-100 rounded-4 overflow-hidden">
+            <div class="ratio ratio-16x9">
+              <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=600&q=80"
+                class="card-img-top object-fit-cover" alt="UI Design Figma"
+                onerror="this.src='https://placehold.co/400x225/212529/ffffff?text=UI+Design+Figma'">
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-body-secondary text-dark align-self-start mb-2">System & UI/UX</span>
+              <h5 class="card-title fw-bold text-dark">Sistem Informasi Jasa Bongkar Muat</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Perancangan sistem informasi pelayanan jasa bongkar muat lengkap dengan mockup dan desain UI menggunakan
+                Figma.
+              </p>
+              <button type="button" class="btn btn-outline-primary btn-sm w-100 mt-3 py-2 fw-semibold"
+                data-bs-toggle="modal" data-bs-target="#modalProyek2">
+                <i class="bi bi-eye me-1"></i> Lihat Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-white border shadow-sm h-100 rounded-4 overflow-hidden">
+            <div class="ratio ratio-16x9">
+              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80"
+                class="card-img-top object-fit-cover" alt="Bug Bounty Hunting"
+                onerror="this.src='https://placehold.co/400x225/212529/ffffff?text=Bug+Bounty+Research'">
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <span class="badge bg-body-secondary text-dark align-self-start mb-2">Bug Bounty</span>
+              <h5 class="card-title fw-bold text-dark">Bug Bounty Hunting (HackerOne & Bugcrowd)</h5>
+              <p class="card-text text-secondary small flex-grow-1">
+                Riset kerentanan pada program bug bounty dengan temuan valid Race Condition, BAC, dan Business Logic
+                Error.
+              </p>
+              <button type="button" class="btn btn-outline-primary btn-sm w-100 mt-3 py-2 fw-semibold"
+                data-bs-toggle="modal" data-bs-target="#modalProyek3">
+                <i class="bi bi-eye me-1"></i> Lihat Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light text-center py-3 px-3 small">
+      &copy; 2026 Muh. Umar Yusuf. Dibuat dengan Bootstrap 5.3.9.
+    </footer>
+  </div>
+  <!-- ==========================================================
+         POPUP MODALS BOOTSTRAP
+         ========================================================== -->
+
+  <!-- Modal Kontak / Profil -->
+  <div class="modal fade" id="modalKontak" tabindex="-1" aria-labelledby="modalKontakLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title fw-bold" id="modalKontakLabel"><i class="bi bi-person-lines-fill me-2"></i>Kontak &
+            Media Sosial</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-secondary small">Tertarik berdiskusi seputar pengembangan sistem informasi, desain UI, atau
+            keamanan aplikasi web? Silakan hubungi melalui saluran berikut:</p>
+          <ul class="list-group list-group-flush rounded-3 border">
+            <li class="list-group-item">
+              <i class="bi bi-envelope-fill text-primary me-2"></i> Email: <strong>umaryusuf@example.com</strong>
+            </li>
+            <li class="list-group-item">
+              <i class="bi bi-github text-dark me-2"></i> GitHub: <strong>github.com/umaryusuf</strong>
+            </li>
+            <li class="list-group-item">
+              <i class="bi bi-shield-lock-fill text-primary me-2"></i> Bug Bounty: <strong>HackerOne & Bugcrowd</strong>
+            </li>
+          </ul>
+        </div>
+        <div class="modal-footer bg-body-tertiary">
+          <button type="button" class="btn btn-secondary btn-sm px-3" data-bs-dismiss="modal">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Detail Proyek 1 -->
+  <div class="modal fade" id="modalProyek1" tabindex="-1" aria-labelledby="modalProyek1Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title fw-bold" id="modalProyek1Label">Web Application Penetration Testing Lab</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-dark">Melakukan pengujian keamanan aplikasi web secara menyeluruh pada lingkungan laboratorium
+            terisolasi untuk memahami alur eksploitasi serta cara mitigasinya.</p>
+          <h6 class="fw-bold text-primary mt-3">Tools yang Digunakan:</h6>
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Burp Suite</span>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">SQLMap</span>
+            <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Dirsearch</span>
+          </div>
+          <h6 class="fw-bold text-primary">Kerentanan yang Ditemukan:</h6>
+          <ul class="text-secondary small mb-0">
+            <li>SQL Injection (SQLi)</li>
+            <li>Cross-Site Scripting (XSS)</li>
+            <li>Sensitive Information Disclosure</li>
+            <li>Broken Access Control (BAC)</li>
+          </ul>
+        </div>
+        <div class="modal-footer bg-body-tertiary">
+          <button type="button" class="btn btn-primary btn-sm px-3" data-bs-dismiss="modal">Tutup Detail</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Detail Proyek 2 -->
+  <div class="modal fade" id="modalProyek2" tabindex="-1" aria-labelledby="modalProyek2Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title fw-bold" id="modalProyek2Label">Sistem Informasi Jasa Bongkar Muat</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-dark">Merancang alur proses bisnis dan kebutuhan sistem informasi pelayanan jasa bongkar muat
+            barang agar pencatatan operasional lebih cepat, rapi, dan terdigitalisasi.</p>
+          <h6 class="fw-bold text-primary mt-3">Ruang Lingkup Pekerjaan:</h6>
+          <ul class="text-secondary small mb-3">
+            <li>Analisis kebutuhan pengguna & alur sistem (Flowchart / UML)</li>
+            <li>Pembuatan <em>Wireframe</em> dan <em>Mockup</em> layar aplikasi</li>
+            <li>Perancangan desain antarmuka pengguna (UI) interaktif di <strong>Figma</strong></li>
+          </ul>
+          <span class="badge bg-primary-subtle text-primary border border-primary-subtle">Figma UI/UX Design</span>
+        </div>
+        <div class="modal-footer bg-body-tertiary">
+          <button type="button" class="btn btn-primary btn-sm px-3" data-bs-dismiss="modal">Tutup Detail</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Detail Proyek 3 -->
+  <div class="modal fade" id="modalProyek3" tabindex="-1" aria-labelledby="modalProyek3Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title fw-bold" id="modalProyek3Label">Bug Bounty Hunting (HackerOne & Bugcrowd)</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-dark">Berpartisipasi aktif dalam program <em>bug bounty</em> publik maupun privat pada platform
+            <strong>HackerOne</strong> dan <strong>Bugcrowd</strong> sesuai aturan ruang lingkup (<em>scope</em>) yang
+            berlaku.</p>
+          <h6 class="fw-bold text-primary mt-3">Temuan Valid yang Berhasil Dilaporkan:</h6>
+          <ul class="text-secondary small mb-0">
+            <li><strong>Race Condition:</strong> Celah pemrosesan permintaan secara bersamaan (<em>concurrent
+                requests</em>).</li>
+            <li><strong>Broken Access Control (BAC):</strong> Akses tidak sah antar peran atau akun pengguna.</li>
+            <li><strong>Business Logic Error:</strong> Celah pada alur logika bisnis aplikasi.</li>
+          </ul>
+        </div>
+        <div class="modal-footer bg-body-tertiary">
+          <button type="button" class="btn btn-primary btn-sm px-3" data-bs-dismiss="modal">Tutup Detail</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Detail Proyek 2 -->
+  <div class="modal fade" id="modalProyek2" tabindex="-1" aria-labelledby="modalProyek2Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-info text-dark">
+          <h5 class="modal-title fw-bold" id="modalProyek2Label">Sistem Informasi Jasa Bongkar Muat</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-dark">Merancang alur proses bisnis dan kebutuhan sistem informasi pelayanan jasa bongkar muat
+            barang agar pencatatan operasional lebih cepat, rapi, dan terdigitalisasi.</p>
+          <h6 class="fw-bold text-info-emphasis mt-3">Ruang Lingkup Pekerjaan:</h6>
+          <ul class="text-secondary small mb-3">
+            <li>Analisis kebutuhan pengguna & alur sistem (Flowchart / UML)</li>
+            <li>Pembuatan <em>Wireframe</em> dan <em>Mockup</em> layar aplikasi</li>
+            <li>Perancangan desain antarmuka pengguna (UI) interaktif di <strong>Figma</strong></li>
+          </ul>
+          <span class="badge bg-info text-dark">Figma UI/UX Design</span>
+        </div>
+        <div class="modal-footer bg-light">
+          <button type="button" class="btn btn-info text-dark fw-semibold btn-sm px-3" data-bs-dismiss="modal">Tutup
+            Detail</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Detail Proyek 3 -->
+  <div class="modal fade" id="modalProyek3" tabindex="-1" aria-labelledby="modalProyek3Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title fw-bold" id="modalProyek3Label">Bug Bounty Hunting (HackerOne & Bugcrowd)</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-dark">Berpartisipasi aktif dalam program <em>bug bounty</em> publik maupun privat pada platform
+            <strong>HackerOne</strong> dan <strong>Bugcrowd</strong> sesuai aturan ruang lingkup (<em>scope</em>) yang
+            berlaku.</p>
+          <h6 class="fw-bold text-primary mt-3">Temuan Valid yang Berhasil Dilaporkan:</h6>
+          <ul class="text-secondary small mb-0">
+            <li><strong>Race Condition:</strong> Celah pemrosesan permintaan secara bersamaan (<em>concurrent
+                requests</em>).</li>
+            <li><strong>Broken Access Control (BAC):</strong> Akses tidak sah antar peran atau akun pengguna.</li>
+            <li><strong>Business Logic Error:</strong> Celah pada alur logika bisnis aplikasi.</li>
+          </ul>
+        </div>
+        <div class="modal-footer bg-light">
+          <button type="button" class="btn btn-primary btn-sm px-3" data-bs-dismiss="modal">Tutup Detail</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
