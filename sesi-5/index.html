@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warteg Barihay Express</title>
+  <!-- Font Inter & Icon SVG inline agar 100% mandiri tanpa framework -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon">🍳</span>
+        <span>Warteg Barihay Express</span>
+      </a>
+      <div class="nav-links">
+        <a href="#katalog">Daftar Menu</a>
+        <a href="#pengiriman">Pengiriman</a>
+        <a href="#tentang">Tentang Kami</a>
+        <button type="button" class="cart-btn" id="openCartBtn">
+          Pesanan
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO & LOKASI PENGIRIMAN -->
+  <header class="hero" id="pengiriman">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">Masakan Rumahan Fresh Setiap Hari</span>
+        <h1>Makan Enak, Hemat &amp; Higienis</h1>
+        <p>
+          Tersedia 30 menu warteg favorit lengkap dengan informasi <strong>batas waktu konsumsi</strong> agar makanan
+          tetap segar dan aman disantap.
+        </p>
+      </div>
+
+      <div class="delivery-card">
+        <div class="delivery-header">
+          <span>📍 Metode Pemesanan</span>
+          <span class="method-pill" id="activeMethodBadge">Pengiriman</span>
+        </div>
+        <div class="method-toggle">
+          <button type="button" class="method-btn active" id="btnDelivery">🛵 Kirim ke Lokasi</button>
+          <button type="button" class="method-btn" id="btnPickup">🏪 Ambil di Toko</button>
+        </div>
+
+        <!-- Box Alamat Pengiriman -->
+        <div id="deliveryBox">
+          <label for="deliveryAddress" class="field-label">Alamat Pengiriman (Bekasi &amp; Sekitarnya)</label>
+          <input type="text" id="deliveryAddress" class="input-control" value="Jl. Ahmad Yani No. 12, Bekasi Selatan"
+            placeholder="Masukkan alamat lengkap...">
+          <input type="text" id="deliveryNote" class="input-control" placeholder="Patokan / catatan kurir (opsional)">
+          <p class="helper-text">Ongkos kirim flat: <strong>Rp 8.000</strong> (Estimasi 20–35 menit)</p>
+        </div>
+
+        <!-- Box Ambil di Toko -->
+        <div id="pickupBox" class="pickup-box">
+          <strong>Warteg Barihay Express - Cabang Bekasi</strong>
+          <div>Jl. Raya Kalimalang No. 88, Bekasi Barat.</div>
+          <div style="margin-top: 4px;"><strong>Gratis Ongkir</strong> • Siap diambil dalam 10–15 menit.</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main class="container" id="katalog">
+    <!-- Switcher Halaman: Makanan vs Minuman (Gaya sama seperti Metode Pemesanan) -->
+    <div class="page-toggle" role="tablist" aria-label="Pilih Halaman Menu">
+      <button type="button" class="method-btn active" id="btnTabMakanan">🍲 Menu Makanan</button>
+      <button type="button" class="method-btn" id="btnTabMinuman">🥤 Menu Minuman</button>
+    </div>
+
+    <!-- Toolbar Filter -->
+    <section class="toolbar">
+      <div class="toolbar-grid">
+        <div>
+          <label for="searchInput" class="field-label">Cari Menu</label>
+          <input type="text" id="searchInput" class="input-control" style="margin-bottom:0;"
+            placeholder="Cari lauk, sayur, atau minuman...">
+        </div>
+        <div>
+          <label for="categoryFilter" class="field-label">Kategori Menu</label>
+          <select id="categoryFilter" class="input-control" style="margin-bottom:0;">
+            <option value="all">Semua Kategori</option>
+          </select>
+        </div>
+        <div>
+          <label for="sortSelect" class="field-label">Urutkan Harga</label>
+          <select id="sortSelect" class="input-control" style="margin-bottom:0;">
+            <option value="default">Urutan Default</option>
+            <option value="asc">Harga: Murah ke Mahal</option>
+            <option value="desc">Harga: Mahal ke Murah</option>
+          </select>
+        </div>
+      </div>
+      <div class="toolbar-meta">
+        <span id="resultInfo">Menampilkan menu...</span>
+        <button type="button" id="resetBtn" class="btn-reset">Reset Filter</button>
+      </div>
+    </section>
+
+    <!-- Grid Menu -->
+    <section id="menuGrid" class="menu-grid"></section>
+
+    <!-- Jika Kosong -->
+    <div id="emptyState" class="empty-state">
+      <h3>Menu tidak ditemukan</h3>
+      <p>Coba ubah kata kunci pencarian atau pilih kategori lain.</p>
+    </div>
+
+    <!-- Pagination -->
+    <nav id="pagination" class="pagination" aria-label="Pagination menu"></nav>
+
+    <!-- Section Tentang Warteg & Kontak WhatsApp -->
+    <section id="tentang" class="about-section">
+      <div class="about-grid">
+        <div>
+          <span class="hero-badge" style="margin-bottom:10px;">Tentang Kami</span>
+          <h2>Warteg Barihay Express</h2>
+          <p>
+            Kami menyajikan masakan rumahan khas warteg yang dimasak segar setiap pagi dengan bahan pilihan, harga ramah
+            di kantong, dan proses pengolahan yang higienis. Setiap menu dilengkapi keterangan <strong>batas waktu
+              konsumsi</strong> agar makanan tetap nikmat dan aman disantap.
+          </p>
+          <div class="about-features">
+            <div class="feature-box">
+              <strong>🍲 Fresh Setiap Hari</strong>
+              Dimasak hangat setiap pagi tanpa pengawet.
+            </div>
+            <div class="feature-box">
+              <strong>⏱ Batas Konsumsi</strong>
+              Info ketahanan jelas agar tidak mudah basi.
+            </div>
+            <div class="feature-box">
+              <strong>🛵 Antar &amp; Pickup</strong>
+              Bisa dikirim ke lokasi atau ambil di toko.
+            </div>
+          </div>
+          <!-- Ganti 6281234567890 dengan nomor WhatsApp asli Anda -->
+          <a href="https://wa.me/6281234567890?text=Halo%20Warteg%20Bahari%20Express%2C%20saya%20ingin%20bertanya%20seputar%20pesanan%20makanan."
+            target="_blank" rel="noopener noreferrer" class="wa-btn">
+            💬 Hubungi via WhatsApp
+          </a>
+        </div>
+        <div class="info-panel">
+          <div>
+            <strong>📍 Alamat Cabang</strong>
+            Jl. Raya Kalimalang No. 88, Bekasi Barat
+          </div>
+          <div>
+            <strong>🕘 Jam Operasional</strong>
+            Setiap Hari: 07.00 – 21.00 WIB
+            <div><span id="storeStatusBadge" class="store-status open">🟢 Memeriksa status...</span></div>
+          </div>
+          <div>
+            <strong>📞 Layanan Pesanan / Catering</strong>
+            +62 812-3456-7890 (WhatsApp)
+          </div>
+          <div>
+            <strong>💰 Pembayaran</strong>
+            QRIS, Transfer Bank, dan Tunai (COD / Ambil di Toko)
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><strong>Warteg Barihay Express</strong></p>
+    <p style="margin: 6px 0;">
+      <a href="https://wa.me/6281234567890?text=Halo%20Warteg%20Bahari%20Express" target="_blank"
+        rel="noopener noreferrer" style="color:#4ade80; font-weight:600;">
+        💬 Chat WhatsApp: +62 812-3456-7890
+      </a>
+    </p>
+    <p>&copy; Warteg Barihay</p>
+  </footer>
+
+  <!-- MODAL DETAIL MENU -->
+  <div class="overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitleHeader" style="font-size:1rem;">Detail Menu</h3>
+        <button type="button" class="close-btn" id="closeModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="" class="modal-img">
+        <div>
+          <span id="modalCategory" class="badge-cat"></span>
+          <h2 id="modalName" style="font-size:1.3rem; margin:8px 0 4px;"></h2>
+          <div id="modalPrice" class="price-value" style="font-size:1.2rem; margin-bottom:10px;"></div>
+          <p id="modalDesc" style="font-size:0.88rem; color:var(--text-muted);"></p>
+          <div class="alert-warning">
+            ⏱ <strong>Batas Konsumsi:</strong> <span id="modalShelfLife"></span>
+          </div>
+          <button type="button" class="btn-primary btn-full" id="modalAddBtn">+ Tambah ke Pesanan</button>
+          <div class="alert-success" id="modalToast">Menu berhasil ditambahkan ke pesanan!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DRAWER KERANJANG -->
+  <div class="drawer-overlay" id="drawerOverlay">
+    <div class="drawer">
+      <div class="drawer-header">
+        <h3>Daftar Pesanan</h3>
+        <button type="button" class="close-btn" id="closeCartBtn">&times;</button>
+      </div>
+      <div class="drawer-method">
+        <strong id="cartMethodTitle">🛵 Pengiriman ke Lokasi</strong>
+        <span id="cartMethodDetail">Jl. Ahmad Yani No. 12, Bekasi Selatan</span>
+      </div>
+      <div class="drawer-scroll-body">
+        <div class="drawer-items" id="cartItems"></div>
+        <div class="drawer-empty" id="cartEmpty">
+          <p><strong>Pesanan masih kosong</strong></p>
+          <p>Pilih menu warteg favoritmu untuk disimpan sebelum pembayaran.</p>
+        </div>
+        <div class="drawer-footer" id="cartFooter" style="display:none;">
+          <div class="summary-row">
+            <span>Subtotal Makanan</span>
+            <span id="cartSubtotal">Rp 0</span>
+          </div>
+          <div class="summary-row">
+            <span>Biaya Pengiriman</span>
+            <span id="cartShipping">Rp 8.000</span>
+          </div>
+          <div class="summary-total">
+            <span>Total Pembayaran</span>
+            <span id="cartTotal">Rp 0</span>
+          </div>
+          <label for="customerName" class="field-label">Nama Pemesan</label>
+          <input type="text" id="customerName" class="input-control" placeholder="Contoh: Budi Santoso">
+          <label for="customerPhone" class="field-label">No. HP / WhatsApp Pemesan</label>
+          <input type="tel" id="customerPhone" class="input-control" placeholder="Contoh: 081234567890">
+          <div id="cartAddressGroup">
+            <label for="cartDeliveryAddress" class="field-label">Alamat Lengkap Pemesan</label>
+            <input type="text" id="cartDeliveryAddress" class="input-control"
+              placeholder="Jalan, nomor rumah, RT/RW, kelurahan...">
+          </div>
+          <label for="orderNotes" class="field-label">Catatan Pesanan (Opsional)</label>
+          <input type="text" id="orderNotes" class="input-control"
+            placeholder="Contoh: sambal dipisah, nasi setengah...">
+          <label for="paymentMethod" class="field-label">Metode Pembayaran</label>
+          <select id="paymentMethod" class="input-control">
+            <option value="QRIS">QRIS (Scan Barcode)</option>
+            <option value="Transfer Bank">Transfer Bank (BCA / Mandiri)</option>
+            <option value="COD">COD (Bayar di Tempat / Tunai)</option>
+          </select>
+          <div id="paymentInfoBox" class="payment-info-box"></div>
+          <button type="button" class="btn-primary btn-full" id="checkoutBtn" style="background-color:#25D366;">💬 Kirim
+            Pesanan via WhatsApp</button>
+          <button type="button" class="btn-danger-outline" id="clearCartBtn">Kosongkan Pesanan</button>
+          <div class="alert-success" id="checkoutFeedback"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Bar Keranjang Mobile -->
+  <button type="button" class="mobile-cart-bar" id="mobileCartBar">
+    <span id="mobileCartCount">0 item di pesanan</span>
+    <span id="mobileCartTotal">Rp 0 →</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
