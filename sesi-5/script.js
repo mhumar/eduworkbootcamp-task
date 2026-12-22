@@ -9,8 +9,7 @@ const albums = [
     year: 2012,
     price: 265000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/kendrickgoodkid.jpg",
     tracks: [
       "Sherane a.k.a Master Splinter's Daughter",
       "Bitch, Don't Kill My Vibe",
@@ -28,8 +27,7 @@ const albums = [
     year: 2023,
     price: 295000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/travisscotutopia.png",
     tracks: [
       "HYAENA",
       "THANK GOD",
@@ -47,8 +45,7 @@ const albums = [
     year: 2020,
     price: 285000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/playboicartiwhole.png",
     tracks: [
       "Rockstar Made",
       "Go2DaMoon",
@@ -66,8 +63,7 @@ const albums = [
     year: 2024,
     price: 275000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/dontoliverhardstonepsycho.jpg",
     tracks: [
       "KRYPTONITE",
       "TORE UP",
@@ -85,8 +81,7 @@ const albums = [
     year: 2018,
     price: 280000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/travisscottastroworld.jpg",
     tracks: [
       "STARGAZING",
       "SICKO MODE",
@@ -104,8 +99,7 @@ const albums = [
     year: 2024,
     price: 290000,
     status: "Pre-Order",
-    image:
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/gnxkendrick.jpg",
     tracks: [
       "wacced out murals",
       "squabble up",
@@ -123,8 +117,7 @@ const albums = [
     year: 2024,
     price: 285000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/chromakopia.jpg",
     tracks: [
       "St. Chroma",
       "Rah Tah Tah",
@@ -142,8 +135,7 @@ const albums = [
     year: 2022,
     price: 270000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/heroes&villain.jpg",
     tracks: [
       "On Time",
       "Superhero",
@@ -161,8 +153,7 @@ const albums = [
     year: 2014,
     price: 255000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/2014foresthills.jpg",
     tracks: [
       "Intro",
       "January 28th",
@@ -180,8 +171,7 @@ const albums = [
     year: 2018,
     price: 275000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/dielit.jpg",
     tracks: [
       "Long Time (Intro)",
       "R.I.P.",
@@ -201,8 +191,7 @@ const albums = [
     year: 2023,
     price: 280000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/1989.png",
     tracks: [
       "Welcome To New York",
       "Blank Space",
@@ -220,8 +209,7 @@ const albums = [
     year: 2024,
     price: 275000,
     status: "Pre-Order",
-    image:
-      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/hitmehard.jpg",
     tracks: [
       "SKINNY",
       "LUNCH",
@@ -239,8 +227,7 @@ const albums = [
     year: 2023,
     price: 265000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/thefirsttime.png",
     tracks: [
       "SORRY",
       "BLEED",
@@ -258,8 +245,7 @@ const albums = [
     year: 2024,
     price: 270000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/shortnsweet.jpg",
     tracks: [
       "Taste",
       "Please Please Please",
@@ -277,8 +263,7 @@ const albums = [
     year: 2023,
     price: 260000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/guts.png",
     tracks: [
       "all-american bitch",
       "bad idea right?",
@@ -296,8 +281,7 @@ const albums = [
     year: 2020,
     price: 245000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/futurenostalgia.jpg",
     tracks: [
       "Future Nostalgia",
       "Don't Start Now",
@@ -315,8 +299,7 @@ const albums = [
     year: 2024,
     price: 275000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/eternalsunshine.jpg",
     tracks: [
       "intro (end of the world)",
       "bye",
@@ -334,8 +317,7 @@ const albums = [
     year: 2022,
     price: 260000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/harryshouse.jpg",
     tracks: [
       "Music For a Sushi Restaurant",
       "Late Night Talking",
@@ -353,8 +335,7 @@ const albums = [
     year: 2024,
     price: 265000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/brat.jpg",
     tracks: [
       "360",
       "Sympathy is a knife",
@@ -372,8 +353,7 @@ const albums = [
     year: 2010,
     price: 235000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/doowops.jpg",
     tracks: [
       "Grenade",
       "Just the Way You Are",
@@ -393,8 +373,7 @@ const albums = [
     year: 2016,
     price: 340000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/blonde.jpg",
     tracks: ["Nikes", "Ivy", "Pink + White", "Solo", "Self Control", "Nights"],
   },
   {
@@ -405,8 +384,7 @@ const albums = [
     year: 2022,
     price: 260000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/sos.jpg",
     tracks: ["SOS", "Kill Bill", "Seek & Destroy", "Low", "Blind", "Snooze"],
   },
   {
@@ -417,8 +395,7 @@ const albums = [
     year: 2020,
     price: 270000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/afterhours.jpg",
     tracks: [
       "Alone Again",
       "Heartless",
@@ -436,8 +413,7 @@ const albums = [
     year: 2017,
     price: 275000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/freudian.jpg",
     tracks: [
       "Get You",
       "Best Part",
@@ -455,8 +431,7 @@ const albums = [
     year: 2022,
     price: 265000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/wasteland.jpg",
     tracks: [
       "VILLAIN'S THEME",
       "LOOSE CHANGE",
@@ -474,8 +449,7 @@ const albums = [
     year: 2017,
     price: 250000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/ctrl.jpg",
     tracks: [
       "Supermodel",
       "Love Galore",
@@ -493,8 +467,7 @@ const albums = [
     year: 2022,
     price: 255000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/geminirights.jpg",
     tracks: [
       "Static",
       "Helmet",
@@ -512,8 +485,7 @@ const albums = [
     year: 2023,
     price: 265000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/redmooninvenus.jpg",
     tracks: [
       "I Wish you Roses",
       "Worth the Wait",
@@ -531,8 +503,7 @@ const albums = [
     year: 2021,
     price: 245000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/stilloverit.png",
     tracks: [
       "Bitter",
       "Ex For A Reason",
@@ -550,8 +521,7 @@ const albums = [
     year: 2012,
     price: 310000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/channelorange.jpg",
     tracks: [
       "Thinkin Bout You",
       "Sweet Life",
@@ -571,8 +541,7 @@ const albums = [
     year: 1995,
     price: 255000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/whatsthestory.png",
     tracks: [
       "Hello",
       "Roll With It",
@@ -590,8 +559,7 @@ const albums = [
     year: 1994,
     price: 250000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/definitelymaybe.png",
     tracks: [
       "Rock 'n' Roll Star",
       "Shakermaker",
@@ -609,8 +577,7 @@ const albums = [
     year: 1994,
     price: 250000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/parklife.jpg",
     tracks: [
       "Girls & Boys",
       "Tracy Jacks",
@@ -628,8 +595,7 @@ const albums = [
     year: 1997,
     price: 245000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/blur.jpg",
     tracks: [
       "Beetlebum",
       "Song 2",
@@ -647,8 +613,7 @@ const albums = [
     year: 2013,
     price: 245000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/am.png",
     tracks: [
       "Do I Wanna Know?",
       "R U Mine?",
@@ -666,8 +631,7 @@ const albums = [
     year: 1995,
     price: 240000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/differentclass.png",
     tracks: [
       "Mis-Shapes",
       "Common People",
@@ -685,8 +649,7 @@ const albums = [
     year: 1997,
     price: 245000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/urbanhymns.png",
     tracks: [
       "Bitter Sweet Symphony",
       "Sonnet",
@@ -704,8 +667,7 @@ const albums = [
     year: 1994,
     price: 255000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/dogmanstar.jpg",
     tracks: [
       "Introducing the Band",
       "We Are the Pigs",
@@ -723,8 +685,7 @@ const albums = [
     year: 1995,
     price: 260000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/thebends.jpg",
     tracks: [
       "Planet Telex",
       "The Bends",
@@ -742,8 +703,7 @@ const albums = [
     year: 2001,
     price: 240000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/isthisit.jpg",
     tracks: [
       "Is This It",
       "The Modern Age",
@@ -763,8 +723,7 @@ const albums = [
     year: 2023,
     price: 310000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/getup.jpg",
     tracks: [
       "New Jeans",
       "Super Shy",
@@ -782,8 +741,7 @@ const albums = [
     year: 2022,
     price: 330000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/bornpink.jpg",
     tracks: [
       "Pink Venom",
       "Shut Down",
@@ -801,8 +759,7 @@ const albums = [
     year: 2022,
     price: 360000,
     status: "Pre-Order",
-    image:
-      "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/proof.jpg",
     tracks: [
       "Born Singer",
       "No More Dream",
@@ -820,8 +777,7 @@ const albums = [
     year: 2025,
     price: 295000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/coloroutsidethelines.jpg",
     tracks: ["GO!", "What You Want", "FaSHioN", "JoyRide", "Lullaby"],
   },
   {
@@ -832,8 +788,7 @@ const albums = [
     year: 2026,
     price: 305000,
     status: "Pre-Order",
-    image:
-      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/greengreen.jpg",
     tracks: [
       "TNT",
       "REDRED",
@@ -851,8 +806,7 @@ const albums = [
     year: 2026,
     price: 285000,
     status: "Pre-Order",
-    image:
-      "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/shotcallers.jpg",
     tracks: [
       "Moonwalkin'",
       "Saucin'",
@@ -869,8 +823,7 @@ const albums = [
     year: 2025,
     price: 290000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/thechase.png",
     tracks: ["The Chase", "Butterflies", "Focus", "Style", "Echo"],
   },
   {
@@ -881,8 +834,7 @@ const albums = [
     year: 2024,
     price: 315000,
     status: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/drip.jpg",
     tracks: [
       "CLIK CLAK",
       "DRIP",
@@ -900,8 +852,7 @@ const albums = [
     year: 2024,
     price: 295000,
     status: "In Stock",
-    image:
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/whiplash.jpg",
     tracks: [
       "Whiplash",
       "Kill It",
@@ -919,8 +870,7 @@ const albums = [
     year: 2024,
     price: 325000,
     status: "Limited Edition",
-    image:
-      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    image: "/eduworkbootcamp-task/sesi-5/img/spillthefeels.png",
     tracks: [
       "Eyes on you",
       "LOVE, MONEY, FAME",
