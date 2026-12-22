@@ -1,388 +1,963 @@
-// Data 30 Menu Warteg
-const menuItems = [
+// Data 50 Album CD (10 album per genre: Hip-Hop, Pop, R&B, Britpop & Alt-Rock, K-Pop)
+const albums = [
+  // ================= HIP-HOP (10) =================
   {
-    name: "Ayam Goreng Lengkuas",
-    description:
-      "Ayam goreng gurih berbumbu rempah dengan taburan serundeng lengkuas renyah.",
-    category: "Lauk Utama",
+    id: 1,
+    title: "good kid, m.A.A.d city",
+    artist: "Kendrick Lamar",
+    genre: "Hip-Hop",
+    year: 2012,
+    price: 265000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
-    price: 12000,
-    shelfLife: "Maks. 6 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Sherane a.k.a Master Splinter's Daughter",
+      "Bitch, Don't Kill My Vibe",
+      "Backseat Freestyle",
+      "Money Trees",
+      "m.A.A.d city",
+      "Swimming Pools (Drank)",
+    ],
   },
   {
-    name: "Telur Balado Pedas",
-    description:
-      "Telur ayam rebus yang digoreng lalu dibalut sambal balado merah manis pedas.",
-    category: "Lauk Utama",
+    id: 2,
+    title: "Utopia",
+    artist: "Travis Scott",
+    genre: "Hip-Hop",
+    year: 2023,
+    price: 295000,
+    status: "Limited Edition",
     image:
-      "https://images.unsplash.com/photo-1582169296194-e4d644c48063?auto=format&fit=crop&w=600&q=80",
-    price: 7000,
-    shelfLife: "Maks. 5 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "HYAENA",
+      "THANK GOD",
+      "MODERN JAM",
+      "MY EYES",
+      "FE!N",
+      "I KNOW ?",
+    ],
   },
   {
-    name: "Orek Tempe Kering",
-    description:
-      "Potongan tempe goreng garing dibumbui kecap manis, cabai iris, dan daun salam.",
-    category: "Lauk Utama",
+    id: 3,
+    title: "Whole Lotta Red",
+    artist: "Playboi Carti",
+    genre: "Hip-Hop",
+    year: 2020,
+    price: 285000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
-    price: 5000,
-    shelfLife: "Maks. 12 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Rockstar Made",
+      "Go2DaMoon",
+      "Stop Breathing",
+      "Sky",
+      "Vamp Anthem",
+      "New N3on",
+    ],
   },
   {
-    name: "Rendang Daging Sapi",
-    description:
-      "Daging sapi empuk dimasak perlahan dengan santan dan rempah khas Minang.",
-    category: "Lauk Utama",
+    id: 4,
+    title: "HARDSTONE PSYCHO",
+    artist: "Don Toliver",
+    genre: "Hip-Hop",
+    year: 2024,
+    price: 275000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80",
-    price: 18000,
-    shelfLife: "Maks. 8 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "KRYPTONITE",
+      "TORE UP",
+      "BROTHER STONE",
+      "BANDIT",
+      "ATTITUDE",
+      "NEW DROP",
+    ],
   },
   {
-    name: "Ikan Tongkol Suwir Pedas",
-    description:
-      "Tongkol suwir gurih ditumis dengan cabai rawit merah, bawang, dan kemangi segar.",
-    category: "Lauk Utama",
+    id: 5,
+    title: "ASTROWORLD",
+    artist: "Travis Scott",
+    genre: "Hip-Hop",
+    year: 2018,
+    price: 280000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80",
-    price: 9000,
-    shelfLife: "Maks. 4 jam (segera santap)",
+      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "STARGAZING",
+      "SICKO MODE",
+      "STOP TRYING TO BE GOD",
+      "NO BYSTANDERS",
+      "SKELETONS",
+      "CAN'T SAY",
+    ],
   },
   {
-    name: "Sayur Lodeh Labu",
-    description:
-      "Sayuran labu siam, kacang panjang, dan melinjo dalam kuah santan gurih.",
-    category: "Sayur & Tumis",
+    id: 6,
+    title: "GNX",
+    artist: "Kendrick Lamar",
+    genre: "Hip-Hop",
+    year: 2024,
+    price: 290000,
+    status: "Pre-Order",
     image:
-      "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
-    price: 6000,
-    shelfLife: "Maks. 3 jam (kuah santan)",
+      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "wacced out murals",
+      "squabble up",
+      "luther",
+      "tv off",
+      "reincarnated",
+      "heart pt. 6",
+    ],
   },
   {
-    name: "Tumis Kangkung Terasi",
-    description:
-      "Kangkung segar ditumis cepat dengan bawang putih, cabai, dan sedikit terasi.",
-    category: "Sayur & Tumis",
+    id: 7,
+    title: "CHROMAKOPIA",
+    artist: "Tyler, The Creator",
+    genre: "Hip-Hop",
+    year: 2024,
+    price: 285000,
+    status: "Limited Edition",
     image:
-      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
-    price: 5000,
-    shelfLife: "Maks. 3 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "St. Chroma",
+      "Rah Tah Tah",
+      "Noid",
+      "Darling, I",
+      "Sticky",
+      "Like Him",
+    ],
   },
   {
-    name: "Capcay Sayur Kuah",
-    description:
-      "Aneka sayuran wortel, sawi, brokoli, dan bakso dalam kuah kaldu kental gurih.",
-    category: "Sayur & Tumis",
+    id: 8,
+    title: "HEROES & VILLAINS",
+    artist: "Metro Boomin",
+    genre: "Hip-Hop",
+    year: 2022,
+    price: 270000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
-    price: 7000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "On Time",
+      "Superhero",
+      "Too Many Nights",
+      "Raindrops",
+      "Creepin'",
+      "Niagara Falls",
+    ],
   },
   {
-    name: "Sayur Sop Bakso",
-    description:
-      "Kuah kaldu bening hangat berisi wortel, kentang, buncis, dan potongan bakso sapi.",
-    category: "Sayur & Tumis",
+    id: 9,
+    title: "2014 Forest Hills Drive",
+    artist: "J. Cole",
+    genre: "Hip-Hop",
+    year: 2014,
+    price: 255000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80",
-    price: 6000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Intro",
+      "January 28th",
+      "Wet Dreamz",
+      "No Role Modelz",
+      "G.O.M.D.",
+      "Love Yourz",
+    ],
   },
   {
-    name: "Tempe Mendoan Hangat",
-    description:
-      "Tempe tipis dibalut adonan tepung berbumbu daun bawang dan ketumbar.",
-    category: "Gorengan",
+    id: 10,
+    title: "Die Lit",
+    artist: "Playboi Carti",
+    genre: "Hip-Hop",
+    year: 2018,
+    price: 275000,
+    status: "Limited Edition",
     image:
-      "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=600&q=80",
-    price: 2500,
-    shelfLife: "Maks. 4 jam (lebih nikmat hangat)",
+      "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Long Time (Intro)",
+      "R.I.P.",
+      "Lean 4 Real",
+      "Shoota",
+      "FlatBed Freestyle",
+      "No Time",
+    ],
+  },
+
+  // ================= POP (10) =================
+  {
+    id: 11,
+    title: "1989 (Taylor's Version)",
+    artist: "Taylor Swift",
+    genre: "Pop",
+    year: 2023,
+    price: 280000,
+    status: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Welcome To New York",
+      "Blank Space",
+      "Style",
+      "Out Of The Woods",
+      "Shake It Off",
+      "Wildest Dreams",
+    ],
   },
   {
-    name: "Bakwan Sayur Renyah",
-    description:
-      "Gorengan kol, wortel, dan tauge dengan tekstur pinggiran garing dan gurih.",
-    category: "Gorengan",
+    id: 12,
+    title: "HIT ME HARD AND SOFT",
+    artist: "Billie Eilish",
+    genre: "Pop",
+    year: 2024,
+    price: 275000,
+    status: "Pre-Order",
     image:
-      "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80",
-    price: 2000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "SKINNY",
+      "LUNCH",
+      "CHIHIRO",
+      "BIRDS OF A FEATHER",
+      "WILDFLOWER",
+      "L'AMOUR DE MA VIE",
+    ],
   },
   {
-    name: "Tahu Isi Sayur",
-    description:
-      "Tahu goreng berisi tumisan wortel, kol, dan tauge pedas gurih.",
-    category: "Gorengan",
+    id: 13,
+    title: "THE FIRST TIME",
+    artist: "The Kid LAROI",
+    genre: "Pop",
+    year: 2023,
+    price: 265000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=600&q=80",
-    price: 2500,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "SORRY",
+      "BLEED",
+      "NIGHTS LIKE THIS",
+      "TOO MUCH",
+      "LOVE AGAIN",
+      "WHAT'S THE MOVE?",
+    ],
   },
   {
-    name: "Perkedel Kentang",
-    description:
-      "Kentang tumbuk lembut dengan campuran seledri dan bawang goreng, dibalut telur.",
-    category: "Gorengan",
+    id: 14,
+    title: "Short n' Sweet",
+    artist: "Sabrina Carpenter",
+    genre: "Pop",
+    year: 2024,
+    price: 270000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80",
-    price: 3500,
-    shelfLife: "Maks. 5 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Taste",
+      "Please Please Please",
+      "Good Graces",
+      "Espresso",
+      "Bed Chem",
+      "Juno",
+    ],
   },
   {
-    name: "Telur Dadar Tebal Padang",
-    description:
-      "Telur dadar tebal dengan irisan daun bawang, cabai merah, dan kelapa sangrai.",
-    category: "Lauk Utama",
+    id: 15,
+    title: "GUTS",
+    artist: "Olivia Rodrigo",
+    genre: "Pop",
+    year: 2023,
+    price: 260000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=600&q=80",
-    price: 8000,
-    shelfLife: "Maks. 5 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "all-american bitch",
+      "bad idea right?",
+      "vampire",
+      "get him back!",
+      "making the bed",
+      "logical",
+    ],
   },
   {
-    name: "Usus Ayam Goreng Crispy",
-    description:
-      "Usus ayam bersih yang digoreng kering dengan bumbu kuning rempah.",
-    category: "Lauk Utama",
+    id: 16,
+    title: "Future Nostalgia",
+    artist: "Dua Lipa",
+    genre: "Pop",
+    year: 2020,
+    price: 245000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80",
-    price: 7000,
-    shelfLife: "Maks. 8 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Future Nostalgia",
+      "Don't Start Now",
+      "Physical",
+      "Levitating",
+      "Break My Heart",
+      "Hallucinate",
+    ],
   },
   {
-    name: "Ati Ampela Kecap",
-    description:
-      "Ati dan ampela ayam dimasak empuk dalam bumbu kecap manis lada hitam.",
-    category: "Lauk Utama",
+    id: 17,
+    title: "eternal sunshine",
+    artist: "Ariana Grande",
+    genre: "Pop",
+    year: 2024,
+    price: 275000,
+    status: "Limited Edition",
     image:
-      "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80",
-    price: 8000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "intro (end of the world)",
+      "bye",
+      "eternal sunshine",
+      "supernatural",
+      "yes, and?",
+      "we can't be friends",
+    ],
   },
   {
-    name: "Cumi Asin Cabai Hijau",
-    description:
-      "Cumi asin yang dicuci bersih lalu ditumis dengan irisan cabai hijau dan tomat.",
-    category: "Lauk Utama",
+    id: 18,
+    title: "Harry's House",
+    artist: "Harry Styles",
+    genre: "Pop",
+    year: 2022,
+    price: 260000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=80",
-    price: 13000,
-    shelfLife: "Maks. 5 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Music For a Sushi Restaurant",
+      "Late Night Talking",
+      "Grapejuice",
+      "As It Was",
+      "Daylight",
+      "Matilda",
+    ],
   },
   {
-    name: "Kerang Dara Balado",
-    description:
-      "Daging kerang dara segar dimasak bumbu merah pedas wangi daun jeruk.",
-    category: "Lauk Utama",
+    id: 19,
+    title: "BRAT",
+    artist: "Charli xcx",
+    genre: "Pop",
+    year: 2024,
+    price: 265000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
-    price: 10000,
-    shelfLife: "Maks. 3 jam (segera santap)",
+      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "360",
+      "Sympathy is a knife",
+      "Von dutch",
+      "Everything is romantic",
+      "Apple",
+      "365",
+    ],
   },
   {
-    name: "Sambal Goreng Kentang Ati",
-    description:
-      "Potongan kentang dadu dan ati ayam berbalut bumbu sambal goreng santan ringan.",
-    category: "Sayur & Tumis",
+    id: 20,
+    title: "Doo-Wops & Hooligans",
+    artist: "Bruno Mars",
+    genre: "Pop",
+    year: 2010,
+    price: 235000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
-    price: 7000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Grenade",
+      "Just the Way You Are",
+      "Our First Time",
+      "Runaway Baby",
+      "Marry You",
+      "Talking to the Moon",
+    ],
+  },
+
+  // ================= R&B (10) =================
+  {
+    id: 21,
+    title: "Blonde",
+    artist: "Frank Ocean",
+    genre: "R&B",
+    year: 2016,
+    price: 340000,
+    status: "Limited Edition",
+    image:
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    tracks: ["Nikes", "Ivy", "Pink + White", "Solo", "Self Control", "Nights"],
   },
   {
-    name: "Sayur Asem Jakarta",
-    description:
-      "Sayuran segar jagung, melinjo, labu siam, dan kacang panjang kuah asam segar.",
-    category: "Sayur & Tumis",
+    id: 22,
+    title: "SOS",
+    artist: "SZA",
+    genre: "R&B",
+    year: 2022,
+    price: 260000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
-    price: 6000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    tracks: ["SOS", "Kill Bill", "Seek & Destroy", "Low", "Blind", "Snooze"],
   },
   {
-    name: "Mie Goreng Warteg",
-    description:
-      "Mie kuning goreng kenyal dengan campuran sawi hijau, kol, dan suwiran ayam.",
-    category: "Sayur & Tumis",
+    id: 23,
+    title: "After Hours",
+    artist: "The Weeknd",
+    genre: "R&B",
+    year: 2020,
+    price: 270000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80",
-    price: 6000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Alone Again",
+      "Heartless",
+      "Blinding Lights",
+      "In Your Eyes",
+      "Save Your Tears",
+      "After Hours",
+    ],
   },
   {
-    name: "Bihun Goreng Kecap",
-    description:
-      "Bihun lembut dengan bumbu bawang putih, kecap manis, dan taburan bawang goreng.",
-    category: "Sayur & Tumis",
+    id: 24,
+    title: "Freudian",
+    artist: "Daniel Caesar",
+    genre: "R&B",
+    year: 2017,
+    price: 275000,
+    status: "Limited Edition",
     image:
-      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80",
-    price: 5000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Get You",
+      "Best Part",
+      "Hold Me Down",
+      "We Find Love",
+      "Blessed",
+      "Japanese Denim",
+    ],
   },
   {
-    name: "Sambal Terasi Ulek",
-    description:
-      "Sambal dadakan ulek tangan dengan terasi bakar wangi dan perasan jeruk limau.",
-    category: "Sambal & Pelengkap",
+    id: 25,
+    title: "Wasteland",
+    artist: "Brent Faiyaz",
+    genre: "R&B",
+    year: 2022,
+    price: 265000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1582169296194-e4d644c48063?auto=format&fit=crop&w=600&q=80",
-    price: 3000,
-    shelfLife: "Maks. 6 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "VILLAIN'S THEME",
+      "LOOSE CHANGE",
+      "ALL MINE",
+      "PRICE OF FAME",
+      "JACKIE BROWN",
+      "GRAVITY",
+    ],
   },
   {
-    name: "Kerupuk Kaleng Putih",
-    description: "Kerupuk aci renyah pelengkap wajib makan warteg.",
-    category: "Sambal & Pelengkap",
+    id: 26,
+    title: "Ctrl",
+    artist: "SZA",
+    genre: "R&B",
+    year: 2017,
+    price: 250000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80",
-    price: 2000,
-    shelfLife: "Maks. 24 jam (wadah tertutup)",
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Supermodel",
+      "Love Galore",
+      "Doves in the Wind",
+      "The Weekend",
+      "Garden (Say It Like Dat)",
+      "Broken Clocks",
+    ],
   },
   {
-    name: "Nasi Putih Pulen",
-    description: "Satu porsi nasi putih pulen hangat dari beras pilihan.",
-    category: "Sambal & Pelengkap",
+    id: 27,
+    title: "Gemini Rights",
+    artist: "Steve Lacy",
+    genre: "R&B",
+    year: 2022,
+    price: 255000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=600&q=80",
-    price: 5000,
-    shelfLife: "Maks. 6 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Static",
+      "Helmet",
+      "Mercury",
+      "Bad Habit",
+      "Sunshine",
+      "Give You the World",
+    ],
   },
   {
-    name: "Paket Hemat 1 (Nasi+Orek+Telur)",
-    description:
-      "Kombinasi nasi putih, orek tempe kering, dan telur balado pedas.",
-    category: "Paket Hemat",
+    id: 28,
+    title: "Red Moon in Venus",
+    artist: "Kali Uchis",
+    genre: "R&B",
+    year: 2023,
+    price: 265000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
-    price: 14000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "I Wish you Roses",
+      "Worth the Wait",
+      "Moonlight",
+      "Fantasy",
+      "Endlessly",
+      "All Mine",
+    ],
   },
   {
-    name: "Paket Kenyang (Nasi+Ayam+Sayur)",
-    description:
-      "Nasi putih, ayam goreng lengkuas, dan pilihan tumis sayur harian.",
-    category: "Paket Hemat",
+    id: 29,
+    title: "Still Over It",
+    artist: "Summer Walker",
+    genre: "R&B",
+    year: 2021,
+    price: 245000,
+    status: "In Stock",
     image:
-      "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
-    price: 20000,
-    shelfLife: "Maks. 4 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Bitter",
+      "Ex For A Reason",
+      "No Love",
+      "Throw It Away",
+      "Constant Bullshit",
+      "Unloyal",
+    ],
   },
   {
-    name: "Es Teh Manis Jumbo",
-    description:
-      "Teh melati wangi dingin dengan gula asli, ukuran gelas jumbo menyegarkan.",
-    category: "Minuman",
+    id: 30,
+    title: "channel ORANGE",
+    artist: "Frank Ocean",
+    genre: "R&B",
+    year: 2012,
+    price: 310000,
+    status: "Limited Edition",
     image:
-      "https://images.unsplash.com/photo-1556679344-c7306c1976bc?auto=format&fit=crop&w=600&q=80",
-    price: 4000,
-    shelfLife: "Maks. 2 jam (sebelum es mencair)",
+      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Thinkin Bout You",
+      "Sweet Life",
+      "Super Rich Kids",
+      "Pyramids",
+      "Lost",
+      "Forrest Gump",
+    ],
+  },
+
+  // ================= BRITPOP & ALT-ROCK (10) =================
+  {
+    id: 31,
+    title: "(What's the Story) Morning Glory?",
+    artist: "Oasis",
+    genre: "Britpop & Alt-Rock",
+    year: 1995,
+    price: 255000,
+    status: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Hello",
+      "Roll With It",
+      "Wonderwall",
+      "Don't Look Back in Anger",
+      "Some Might Say",
+      "Champagne Supernova",
+    ],
   },
   {
-    name: "Es Jeruk Peras Murni",
-    description:
-      "Perasan jeruk pontianak asli dingin dengan rasa manis asam segar.",
-    category: "Minuman",
+    id: 32,
+    title: "Definitely Maybe",
+    artist: "Oasis",
+    genre: "Britpop & Alt-Rock",
+    year: 1994,
+    price: 250000,
+    status: "Limited Edition",
     image:
-      "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=600&q=80",
-    price: 6000,
-    shelfLife: "Maks. 2 jam (segera diminum)",
+      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Rock 'n' Roll Star",
+      "Shakermaker",
+      "Live Forever",
+      "Supersonic",
+      "Cigarettes & Alcohol",
+      "Slide Away",
+    ],
   },
   {
-    name: "Es Kopi Susu Gula Aren",
-    description: "Kopi hitam wangi dipadukan susu creamy dan gula aren cair.",
-    category: "Minuman",
+    id: 33,
+    title: "Parklife",
+    artist: "Blur",
+    genre: "Britpop & Alt-Rock",
+    year: 1994,
+    price: 250000,
+    status: "Best Seller",
     image:
-      "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80",
-    price: 10000,
-    shelfLife: "Maks. 3 jam (suhu ruang)",
+      "https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Girls & Boys",
+      "Tracy Jacks",
+      "End of a Century",
+      "Parklife",
+      "To the End",
+      "This Is a Low",
+    ],
+  },
+  {
+    id: 34,
+    title: "Blur (Self-Titled)",
+    artist: "Blur",
+    genre: "Britpop & Alt-Rock",
+    year: 1997,
+    price: 245000,
+    status: "In Stock",
+    image:
+      "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Beetlebum",
+      "Song 2",
+      "Country Sad Ballad Man",
+      "M.O.R.",
+      "On Your Own",
+      "Look Inside America",
+    ],
+  },
+  {
+    id: 35,
+    title: "AM",
+    artist: "Arctic Monkeys",
+    genre: "Britpop & Alt-Rock",
+    year: 2013,
+    price: 245000,
+    status: "In Stock",
+    image:
+      "https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Do I Wanna Know?",
+      "R U Mine?",
+      "One for the Road",
+      "Arabella",
+      "I Want It All",
+      "I Wanna Be Yours",
+    ],
+  },
+  {
+    id: 36,
+    title: "Different Class",
+    artist: "Pulp",
+    genre: "Britpop & Alt-Rock",
+    year: 1995,
+    price: 240000,
+    status: "In Stock",
+    image:
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Mis-Shapes",
+      "Common People",
+      "Disco 2000",
+      "Sorted for E's & Wizz",
+      "Underwear",
+      "Something Changed",
+    ],
+  },
+  {
+    id: 37,
+    title: "Urban Hymns",
+    artist: "The Verve",
+    genre: "Britpop & Alt-Rock",
+    year: 1997,
+    price: 245000,
+    status: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Bitter Sweet Symphony",
+      "Sonnet",
+      "The Drugs Don't Work",
+      "Lucky Man",
+      "One Day",
+      "Space and Time",
+    ],
+  },
+  {
+    id: 38,
+    title: "Dog Man Star",
+    artist: "Suede",
+    genre: "Britpop & Alt-Rock",
+    year: 1994,
+    price: 255000,
+    status: "Limited Edition",
+    image:
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Introducing the Band",
+      "We Are the Pigs",
+      "Heroine",
+      "The Wild Ones",
+      "New Generation",
+      "The Asphalt World",
+    ],
+  },
+  {
+    id: 39,
+    title: "The Bends",
+    artist: "Radiohead",
+    genre: "Britpop & Alt-Rock",
+    year: 1995,
+    price: 260000,
+    status: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Planet Telex",
+      "The Bends",
+      "High and Dry",
+      "Fake Plastic Trees",
+      "Just",
+      "Street Spirit (Fade Out)",
+    ],
+  },
+  {
+    id: 40,
+    title: "Is This It",
+    artist: "The Strokes",
+    genre: "Britpop & Alt-Rock",
+    year: 2001,
+    price: 240000,
+    status: "In Stock",
+    image:
+      "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Is This It",
+      "The Modern Age",
+      "Soma",
+      "Someday",
+      "Last Nite",
+      "Hard to Explain",
+    ],
+  },
+
+  // ================= K-POP (10) =================
+  {
+    id: 41,
+    title: "Get Up (2nd EP)",
+    artist: "NewJeans",
+    genre: "K-Pop",
+    year: 2023,
+    price: 310000,
+    status: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "New Jeans",
+      "Super Shy",
+      "ETA",
+      "Cool With You",
+      "Get Up",
+      "ASAP",
+    ],
+  },
+  {
+    id: 42,
+    title: "BORN PINK",
+    artist: "BLACKPINK",
+    genre: "K-Pop",
+    year: 2022,
+    price: 330000,
+    status: "Limited Edition",
+    image:
+      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Pink Venom",
+      "Shut Down",
+      "Typa Girl",
+      "Yeah Yeah Yeah",
+      "Hard to Love",
+      "The Happiest Girl",
+    ],
+  },
+  {
+    id: 43,
+    title: "Proof (Standard Edition)",
+    artist: "BTS",
+    genre: "K-Pop",
+    year: 2022,
+    price: 360000,
+    status: "Pre-Order",
+    image:
+      "https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Born Singer",
+      "No More Dream",
+      "I NEED U",
+      "RUN",
+      "Blood Sweat & Tears",
+      "Yet To Come",
+    ],
+  },
+  {
+    id: 44,
+    title: "COLOR OUTSIDE THE LINES",
+    artist: "CORTIS",
+    genre: "K-Pop",
+    year: 2025,
+    price: 295000,
+    status: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    tracks: ["GO!", "What You Want", "FaSHioN", "JoyRide", "Lullaby"],
+  },
+  {
+    id: 45,
+    title: "GREENGREEN",
+    artist: "CORTIS",
+    genre: "K-Pop",
+    year: 2026,
+    price: 305000,
+    status: "Pre-Order",
+    image:
+      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "TNT",
+      "REDRED",
+      "ACAI",
+      "YOUNGCREATORCREW",
+      "Wassup",
+      "Blue Lips",
+    ],
+  },
+  {
+    id: 46,
+    title: "SHOT CALLERS (1st EP)",
+    artist: "LNGSHOT",
+    genre: "K-Pop",
+    year: 2026,
+    price: 285000,
+    status: "Pre-Order",
+    image:
+      "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Moonwalkin'",
+      "Saucin'",
+      "First Take",
+      "Late Night",
+      "Outro: Aim",
+    ],
+  },
+  {
+    id: 47,
+    title: "The Chase",
+    artist: "Hearts2Hearts",
+    genre: "K-Pop",
+    year: 2025,
+    price: 290000,
+    status: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    tracks: ["The Chase", "Butterflies", "Focus", "Style", "Echo"],
+  },
+  {
+    id: 48,
+    title: "DRIP",
+    artist: "BABYMONSTER",
+    genre: "K-Pop",
+    year: 2024,
+    price: 315000,
+    status: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "CLIK CLAK",
+      "DRIP",
+      "Love, Maybe",
+      "Really Like You",
+      "FOREVER",
+      "Love In My Heart",
+    ],
+  },
+  {
+    id: 49,
+    title: "Whiplash",
+    artist: "aespa",
+    genre: "K-Pop",
+    year: 2024,
+    price: 295000,
+    status: "In Stock",
+    image:
+      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Whiplash",
+      "Kill It",
+      "Flights, Not Feelings",
+      "Pink Hoodie",
+      "Flowers",
+      "Just Another Girl",
+    ],
+  },
+  {
+    id: 50,
+    title: "SPILL THE FEELS",
+    artist: "SEVENTEEN",
+    genre: "K-Pop",
+    year: 2024,
+    price: 325000,
+    status: "Limited Edition",
+    image:
+      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    tracks: [
+      "Eyes on you",
+      "LOVE, MONEY, FAME",
+      "1 TO 13",
+      "Candy",
+      "Rain",
+      "Water",
+    ],
   },
 ];
 
-// State Aplikasi
-const ITEMS_PER_PAGE = 6;
-const DELIVERY_FEE = 8000;
-let currentPage = 1;
-let currentSort = "default";
-let currentCategory = "all";
+const WHATSAPP_NUMBER = "6281234567890";
+let currentGenre = "all";
+let currentSort = "featured";
 let currentSearch = "";
-let currentTab = "makanan"; // "makanan" atau "minuman"
-let orderMethod = "delivery";
-let activeModalItem = null;
-let cart = JSON.parse(localStorage.getItem("warteg_vanilla_cart")) || [];
+let activeAlbum = null;
+let cart = JSON.parse(localStorage.getItem("music_cd_cart")) || [];
 
-// Referensi elemen DOM
-const btnTabMakanan = document.getElementById("btnTabMakanan");
-const btnTabMinuman = document.getElementById("btnTabMinuman");
-const menuGrid = document.getElementById("menuGrid");
-const paginationEl = document.getElementById("pagination");
-const searchInput = document.getElementById("searchInput");
-const categoryFilter = document.getElementById("categoryFilter");
-const sortSelect = document.getElementById("sortSelect");
-const resultInfo = document.getElementById("resultInfo");
-const resetBtn = document.getElementById("resetBtn");
+const productGrid = document.getElementById("productGrid");
 const emptyState = document.getElementById("emptyState");
-
-const btnDelivery = document.getElementById("btnDelivery");
-const btnPickup = document.getElementById("btnPickup");
-const deliveryBox = document.getElementById("deliveryBox");
-const pickupBox = document.getElementById("pickupBox");
-const deliveryAddress = document.getElementById("deliveryAddress");
-const activeMethodBadge = document.getElementById("activeMethodBadge");
+const resultCount = document.getElementById("resultCount");
+const filterPanel = document.getElementById("filterPanel");
+const toggleFilterBtn = document.getElementById("toggleFilterBtn");
+const filterBtnText = document.getElementById("filterBtnText");
+const sortSelect = document.getElementById("sortSelect");
+const genrePills = document.querySelectorAll(".genre-pill");
+const toggleSearchBtn = document.getElementById("toggleSearchBtn");
+const searchBarWrap = document.getElementById("searchBarWrap");
+const searchInput = document.getElementById("searchInput");
 
 const modalOverlay = document.getElementById("modalOverlay");
 const drawerOverlay = document.getElementById("drawerOverlay");
 const cartBadge = document.getElementById("cartBadge");
-const cartItems = document.getElementById("cartItems");
-const cartEmpty = document.getElementById("cartEmpty");
-const cartFooter = document.getElementById("cartFooter");
-const cartSubtotal = document.getElementById("cartSubtotal");
-const cartShipping = document.getElementById("cartShipping");
-const cartTotal = document.getElementById("cartTotal");
-const cartMethodTitle = document.getElementById("cartMethodTitle");
-const cartMethodDetail = document.getElementById("cartMethodDetail");
-const checkoutFeedback = document.getElementById("checkoutFeedback");
-const customerName = document.getElementById("customerName");
-const customerPhone = document.getElementById("customerPhone");
-const cartAddressGroup = document.getElementById("cartAddressGroup");
-const cartDeliveryAddress = document.getElementById("cartDeliveryAddress");
-const orderNotes = document.getElementById("orderNotes");
-const paymentMethod = document.getElementById("paymentMethod");
-const paymentInfoBox = document.getElementById("paymentInfoBox");
-const deliveryNote = document.getElementById("deliveryNote");
-const storeStatusBadge = document.getElementById("storeStatusBadge");
-const mobileCartBar = document.getElementById("mobileCartBar");
-const mobileCartCount = document.getElementById("mobileCartCount");
-const mobileCartTotal = document.getElementById("mobileCartTotal");
-
-const WHATSAPP_NUMBER = "6281234567890"; // Ganti dengan nomor WA asli Anda
-
-// Menampilkan informasi sesuai metode pembayaran yang dipilih
-function updatePaymentInfo() {
-  const method = paymentMethod.value;
-  if (method === "Transfer Bank") {
-    paymentInfoBox.innerHTML =
-      "<strong>🏦 Transfer Bank:</strong><br>BCA: 1234567890 (a.n. Warteg Bahari)<br>Mandiri: 9876543210 (a.n. Warteg Bahari)<br>Kirim bukti transfer di WhatsApp.";
-  } else if (method === "QRIS") {
-    paymentInfoBox.innerHTML =
-      "<strong>📱 QRIS:</strong><br>Kode QR akan dikirimkan melalui WhatsApp setelah Anda menekan tombol kirim pesanan.";
-  } else {
-    paymentInfoBox.innerHTML =
-      "<strong>💵 COD / Tunai:</strong><br>Siapkan uang tunai pas saat makanan tiba atau saat diambil di toko.";
-  }
-}
-
-paymentMethod.addEventListener("change", updatePaymentInfo);
-
-// Fungsi Utilitas
-function updateStoreStatus() {
-  const hour = new Date().getHours();
-  const isOpen = hour >= 7 && hour < 21;
-  storeStatusBadge.textContent = isOpen
-    ? "🟢 Sedang Buka"
-    : "🔴 Sedang Tutup (Buka 07.00 WIB)";
-  storeStatusBadge.className = `store-status ${isOpen ? "open" : "closed"}`;
-}
+const cartItemsEl = document.getElementById("cartItems");
+const cartEmptyEl = document.getElementById("cartEmpty");
+const cartFooterEl = document.getElementById("cartFooter");
+const cartTotalEl = document.getElementById("cartTotal");
 
 function formatRupiah(num) {
   return new Intl.NumberFormat("id-ID", {
@@ -392,219 +967,216 @@ function formatRupiah(num) {
   }).format(num);
 }
 
-function populateCategories() {
-  categoryFilter.innerHTML = `<option value="all">Semua Kategori</option>`;
-  const source =
-    currentTab === "minuman"
-      ? menuItems.filter((item) => item.category === "Minuman")
-      : menuItems.filter((item) => item.category !== "Minuman");
-  const categories = [...new Set(source.map((item) => item.category))].sort();
-  categories.forEach((cat) => {
-    const opt = document.createElement("option");
-    opt.value = cat;
-    opt.textContent = cat;
-    categoryFilter.appendChild(opt);
-  });
+function getBadgeClass(status) {
+  if (status === "Pre-Order") return "preorder";
+  if (status === "Limited Edition") return "limited";
+  if (status === "Best Seller") return "bestseller";
+  return "";
 }
 
-function switchTab(tab) {
-  currentTab = tab;
-  currentPage = 1;
-  currentCategory = "all";
-  currentSearch = "";
-  searchInput.value = "";
-  btnTabMakanan.classList.toggle("active", tab === "makanan");
-  btnTabMinuman.classList.toggle("active", tab === "minuman");
-  populateCategories();
-  categoryFilter.value = "all";
-  renderMenu();
-}
-
-btnTabMakanan.addEventListener("click", () => switchTab("makanan"));
-btnTabMinuman.addEventListener("click", () => switchTab("minuman"));
-
-function getFilteredMenu() {
-  let list = menuItems.filter((item) => {
-    const matchTab =
-      currentTab === "minuman"
-        ? item.category === "Minuman"
-        : item.category !== "Minuman";
-    const matchCat =
-      currentCategory === "all" || item.category === currentCategory;
+function getFilteredAlbums() {
+  let list = albums.filter((album) => {
+    const matchGenre = currentGenre === "all" || album.genre === currentGenre;
     const q = currentSearch.toLowerCase();
     const matchSearch =
-      item.name.toLowerCase().includes(q) ||
-      item.description.toLowerCase().includes(q) ||
-      item.category.toLowerCase().includes(q);
-    return matchTab && matchCat && matchSearch;
+      album.title.toLowerCase().includes(q) ||
+      album.artist.toLowerCase().includes(q) ||
+      album.genre.toLowerCase().includes(q);
+    return matchGenre && matchSearch;
   });
 
   if (currentSort === "asc") list.sort((a, b) => a.price - b.price);
   if (currentSort === "desc") list.sort((a, b) => b.price - a.price);
+  if (currentSort === "newest") list.sort((a, b) => b.year - a.year);
   return list;
 }
 
-// Render Menu & Pagination
-function renderMenu() {
-  const data = getFilteredMenu();
-  const totalItems = data.length;
-  const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE) || 1;
-  if (currentPage > totalPages) currentPage = totalPages;
+function renderProducts() {
+  const list = getFilteredAlbums();
+  resultCount.textContent = `Menampilkan ${list.length} CD`;
+  productGrid.innerHTML = "";
 
-  const start = (currentPage - 1) * ITEMS_PER_PAGE;
-  const end = start + ITEMS_PER_PAGE;
-  const pageItems = data.slice(start, end);
-
-  const isFiltered =
-    currentCategory !== "all" ||
-    currentSearch !== "" ||
-    currentSort !== "default";
-  resetBtn.style.display = isFiltered ? "inline-block" : "none";
-
-  menuGrid.innerHTML = "";
-  if (totalItems === 0) {
+  if (list.length === 0) {
     emptyState.style.display = "block";
-    resultInfo.textContent = "Menampilkan 0 menu";
-    paginationEl.innerHTML = "";
     return;
   }
-
   emptyState.style.display = "none";
-  resultInfo.textContent = `Menampilkan ${start + 1}–${Math.min(end, totalItems)} dari ${totalItems} menu (Halaman ${currentPage} dari ${totalPages})`;
 
-  pageItems.forEach((item) => {
-    const fallback = `https://placehold.co/600x400/15803d/ffffff?text=${encodeURIComponent(item.name)}`;
+  list.forEach((album) => {
+    const fallback = `https://placehold.co/600x600/080f1b/329dd2?text=${encodeURIComponent(album.title)}`;
     const card = document.createElement("article");
-    card.className = "card";
+    card.className = "product-card";
     card.innerHTML = `
-                    <div class="card-img-wrap">
-                        <img src="${item.image}" alt="${item.name}" loading="lazy" onerror="this.onerror=null;this.src='${fallback}';">
+                    <div class="img-box">
+                        <span class="status-badge ${getBadgeClass(album.status)}">${album.status}</span>
+                        <img src="${album.image}" alt="${album.title}" loading="lazy" onerror="this.onerror=null;this.src='${fallback}';">
+                        <span class="cd-format-tag">CD • ${album.year}</span>
                     </div>
-                    <div class="card-body">
-                        <div class="badges">
-                            <span class="badge-cat">${item.category}</span>
-                            <span class="badge-shelf">⏱ ${item.shelfLife}</span>
-                        </div>
-                        <h3 class="card-title">${item.name}</h3>
-                        <p class="card-desc">${item.description}</p>
-                        <div class="card-footer">
-                            <div>
-                                <span class="price-label">Harga</span>
-                                <span class="price-value">${formatRupiah(item.price)}</span>
-                            </div>
-                            <div class="card-actions">
-                                <button type="button" class="btn-outline btn-detail">Detail</button>
-                                <button type="button" class="btn-primary btn-add">+ Pesan</button>
-                            </div>
-                        </div>
+                    <div class="card-artist">${album.artist}</div>
+                    <h3 class="card-title">${album.title}</h3>
+                    <div class="card-bottom">
+                        <span class="card-price">${formatRupiah(album.price)}</span>
+                        <button type="button" class="quick-add-btn">+ Cart</button>
                     </div>
                 `;
-    card
-      .querySelector(".btn-detail")
-      .addEventListener("click", () => openModal(item, fallback));
-    card.querySelector(".btn-add").addEventListener("click", (e) => {
-      addToCart(item);
+    card.addEventListener("click", (e) => {
+      if (e.target.classList.contains("quick-add-btn")) return;
+      openModal(album, fallback);
+    });
+    card.querySelector(".quick-add-btn").addEventListener("click", (e) => {
+      addToCart(album);
       const btn = e.currentTarget;
-      btn.textContent = "✓";
+      btn.textContent = "Added";
       setTimeout(() => {
-        btn.textContent = "+ Pesan";
+        btn.textContent = "+ Cart";
       }, 700);
     });
-    menuGrid.appendChild(card);
+    productGrid.appendChild(card);
   });
-
-  renderPagination(totalPages);
 }
 
-function renderPagination(totalPages) {
-  paginationEl.innerHTML = "";
-  if (totalPages <= 1) return;
-
-  const createBtn = (label, page, disabled, active) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = `page-btn ${active ? "active" : ""}`;
-    btn.textContent = label;
-    btn.disabled = disabled;
-    btn.addEventListener("click", () => {
-      currentPage = page;
-      renderMenu();
-      document.getElementById("katalog").scrollIntoView({ behavior: "smooth" });
-    });
-    return btn;
-  };
-
-  paginationEl.appendChild(
-    createBtn("« Prev", currentPage - 1, currentPage === 1, false),
-  );
-  for (let i = 1; i <= totalPages; i++) {
-    paginationEl.appendChild(createBtn(i, i, false, i === currentPage));
-  }
-  paginationEl.appendChild(
-    createBtn("Next »", currentPage + 1, currentPage === totalPages, false),
-  );
-}
-
-// Metode Pengiriman
-function updateMethodUI() {
-  const isDelivery = orderMethod === "delivery";
-  btnDelivery.classList.toggle("active", isDelivery);
-  btnPickup.classList.toggle("active", !isDelivery);
-  deliveryBox.style.display = isDelivery ? "block" : "none";
-  pickupBox.style.display = isDelivery ? "none" : "block";
-  cartAddressGroup.style.display = isDelivery ? "block" : "none";
-  activeMethodBadge.textContent = isDelivery ? "Pengiriman" : "Ambil di Toko";
-  cartMethodTitle.textContent = isDelivery
-    ? "🛵 Pengiriman ke Lokasi"
-    : "🏪 Ambil di Toko (Gratis Ongkir)";
-  const currentAddr = deliveryAddress.value.trim();
-  cartDeliveryAddress.value = currentAddr;
-  cartMethodDetail.textContent = isDelivery
-    ? currentAddr || "Alamat belum diisi"
-    : "Warteg Bahari Express - Jl. Raya Kalimalang No. 88, Bekasi Barat";
-  renderCart();
-}
-
-btnDelivery.addEventListener("click", () => {
-  orderMethod = "delivery";
-  updateMethodUI();
-});
-btnPickup.addEventListener("click", () => {
-  orderMethod = "pickup";
-  updateMethodUI();
-});
-deliveryAddress.addEventListener("input", () => {
-  const val = deliveryAddress.value.trim();
-  cartDeliveryAddress.value = val;
-  if (orderMethod === "delivery") {
-    cartMethodDetail.textContent = val || "Alamat belum diisi";
-  }
-});
-cartDeliveryAddress.addEventListener("input", () => {
-  const val = cartDeliveryAddress.value.trim();
-  deliveryAddress.value = val;
-  if (orderMethod === "delivery") {
-    cartMethodDetail.textContent = val || "Alamat belum diisi";
-  }
-});
-
-// Modal Detail
-function openModal(item, fallback) {
-  activeModalItem = item;
+function openModal(album, fallback) {
+  activeAlbum = album;
   const img = document.getElementById("modalImg");
-  img.src = item.image;
-  img.alt = item.name;
+  img.src = album.image;
+  img.alt = album.title;
   img.onerror = () => {
     img.src = fallback;
   };
-  document.getElementById("modalCategory").textContent = item.category;
-  document.getElementById("modalName").textContent = item.name;
-  document.getElementById("modalPrice").textContent = formatRupiah(item.price);
-  document.getElementById("modalDesc").textContent = item.description;
-  document.getElementById("modalShelfLife").textContent = item.shelfLife;
+  document.getElementById("modalGenre").textContent = album.genre;
+  document.getElementById("modalYear").textContent = album.year;
+  document.getElementById("modalTitle").textContent = album.title;
+  document.getElementById("modalArtist").textContent = album.artist;
+  document.getElementById("modalPrice").textContent = formatRupiah(album.price);
   document.getElementById("modalToast").style.display = "none";
+
+  const tracklistEl = document.getElementById("modalTracklist");
+  tracklistEl.innerHTML = "";
+  album.tracks.forEach((track, i) => {
+    const li = document.createElement("li");
+    li.innerHTML = `<span class="track-num">${i + 1}.</span><span>${track}</span>`;
+    tracklistEl.appendChild(li);
+  });
+
   modalOverlay.classList.add("open");
 }
+
+function saveCart() {
+  localStorage.setItem("music_cd_cart", JSON.stringify(cart));
+}
+
+function addToCart(album) {
+  const found = cart.find((c) => c.id === album.id);
+  if (found) found.qty += 1;
+  else cart.push({ ...album, qty: 1 });
+  saveCart();
+  renderCart();
+}
+
+function updateQty(id, delta) {
+  const idx = cart.findIndex((c) => c.id === id);
+  if (idx === -1) return;
+  cart[idx].qty += delta;
+  if (cart[idx].qty <= 0) cart.splice(idx, 1);
+  saveCart();
+  renderCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter((c) => c.id !== id);
+  saveCart();
+  renderCart();
+}
+
+function renderCart() {
+  const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+  const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  cartBadge.textContent = totalQty;
+  cartTotalEl.textContent = formatRupiah(totalPrice);
+
+  if (cart.length === 0) {
+    cartItemsEl.innerHTML = "";
+    cartEmptyEl.style.display = "block";
+    cartFooterEl.style.display = "none";
+    return;
+  }
+
+  cartEmptyEl.style.display = "none";
+  cartFooterEl.style.display = "block";
+  cartItemsEl.innerHTML = "";
+
+  cart.forEach((item) => {
+    const fallback = `https://placehold.co/150x150/080f1b/329dd2?text=${encodeURIComponent(item.title)}`;
+    const el = document.createElement("div");
+    el.className = "cart-item";
+    el.innerHTML = `
+                    <img src="${item.image}" alt="${item.title}" onerror="this.onerror=null;this.src='${fallback}';">
+                    <div class="cart-item-info">
+                        <div class="cart-item-title">${item.title}</div>
+                        <div class="cart-item-meta">${item.artist} • CD (${item.year})</div>
+                        <div class="cart-item-price">${formatRupiah(item.price)}</div>
+                        <div class="qty-row">
+                            <div class="qty-group">
+                                <button type="button" class="qty-btn btn-minus">-</button>
+                                <span class="qty-num">${item.qty}</span>
+                                <button type="button" class="qty-btn btn-plus">+</button>
+                            </div>
+                            <button type="button" class="remove-btn">Remove</button>
+                        </div>
+                    </div>
+                `;
+    el.querySelector(".btn-minus").addEventListener("click", () =>
+      updateQty(item.id, -1),
+    );
+    el.querySelector(".btn-plus").addEventListener("click", () =>
+      updateQty(item.id, 1),
+    );
+    el.querySelector(".remove-btn").addEventListener("click", () =>
+      removeItem(item.id),
+    );
+    cartItemsEl.appendChild(el);
+  });
+}
+
+// Event Listeners
+toggleFilterBtn.addEventListener("click", () => {
+  const isOpen = filterPanel.classList.toggle("open");
+  filterBtnText.textContent = isOpen ? "Hide Filter" : "Show Filter";
+});
+
+toggleSearchBtn.addEventListener("click", () => {
+  const isOpen = searchBarWrap.classList.toggle("open");
+  if (isOpen) searchInput.focus();
+});
+
+searchInput.addEventListener("input", (e) => {
+  currentSearch = e.target.value.trim();
+  renderProducts();
+});
+
+sortSelect.addEventListener("change", (e) => {
+  currentSort = e.target.value;
+  renderProducts();
+});
+
+genrePills.forEach((pill) => {
+  pill.addEventListener("click", () => {
+    currentGenre = pill.dataset.genre;
+    genrePills.forEach((p) => p.classList.toggle("active", p === pill));
+    renderProducts();
+  });
+});
+
+document.querySelectorAll("[data-nav-filter]").forEach((link) => {
+  link.addEventListener("click", () => {
+    const genre = link.dataset.navFilter;
+    currentGenre = genre;
+    genrePills.forEach((p) =>
+      p.classList.toggle("active", p.dataset.genre === genre),
+    );
+    renderProducts();
+  });
+});
 
 document
   .getElementById("closeModalBtn")
@@ -613,106 +1185,13 @@ modalOverlay.addEventListener("click", (e) => {
   if (e.target === modalOverlay) modalOverlay.classList.remove("open");
 });
 document.getElementById("modalAddBtn").addEventListener("click", () => {
-  if (activeModalItem) addToCart(activeModalItem);
+  if (activeAlbum) addToCart(activeAlbum);
   document.getElementById("modalToast").style.display = "block";
 });
-
-// Keranjang Belanja
-function saveCart() {
-  localStorage.setItem("warteg_vanilla_cart", JSON.stringify(cart));
-}
-
-function addToCart(item) {
-  const found = cart.find((c) => c.name === item.name);
-  if (found) found.qty += 1;
-  else cart.push({ ...item, qty: 1 });
-  saveCart();
-  renderCart();
-}
-
-function updateQty(name, delta) {
-  const idx = cart.findIndex((c) => c.name === name);
-  if (idx === -1) return;
-  cart[idx].qty += delta;
-  if (cart[idx].qty <= 0) cart.splice(idx, 1);
-  saveCart();
-  renderCart();
-}
-
-function removeItem(name) {
-  cart = cart.filter((c) => c.name !== name);
-  saveCart();
-  renderCart();
-}
-
-function renderCart() {
-  const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
-  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-  const shipping =
-    orderMethod === "delivery" && cart.length > 0 ? DELIVERY_FEE : 0;
-
-  cartBadge.textContent = totalQty;
-  cartSubtotal.textContent = formatRupiah(subtotal);
-  cartShipping.textContent =
-    shipping === 0 ? "Gratis (Rp 0)" : formatRupiah(shipping);
-  cartTotal.textContent = formatRupiah(subtotal + shipping);
-  mobileCartCount.textContent = `${totalQty} item di pesanan`;
-  mobileCartTotal.textContent = `${formatRupiah(subtotal + shipping)} →`;
-  mobileCartBar.style.display = totalQty > 0 ? "flex" : "none";
-  checkoutFeedback.style.display = "none";
-
-  if (cart.length === 0) {
-    cartItems.innerHTML = "";
-    cartItems.style.display = "none";
-    cartEmpty.style.display = "block";
-    cartFooter.style.display = "none";
-    return;
-  }
-
-  cartItems.style.display = "block";
-  cartEmpty.style.display = "none";
-  cartFooter.style.display = "block";
-  cartItems.innerHTML = "";
-
-  cart.forEach((item) => {
-    const fallback = `https://placehold.co/150x150/15803d/ffffff?text=${encodeURIComponent(item.name)}`;
-    const el = document.createElement("div");
-    el.className = "cart-item";
-    el.innerHTML = `
-                    <img src="${item.image}" alt="${item.name}" onerror="this.onerror=null;this.src='${fallback}';">
-                    <div class="cart-item-info">
-                        <div class="cart-item-name">${item.name}</div>
-                        <div class="cart-item-shelf">⏱ ${item.shelfLife}</div>
-                        <div class="cart-item-price">${formatRupiah(item.price)}</div>
-                        <div class="qty-controls">
-                            <div class="qty-group">
-                                <button type="button" class="qty-btn btn-minus">-</button>
-                                <span class="qty-num">${item.qty}</span>
-                                <button type="button" class="qty-btn btn-plus">+</button>
-                            </div>
-                            <button type="button" class="remove-btn">Hapus</button>
-                        </div>
-                    </div>
-                `;
-    el.querySelector(".btn-minus").addEventListener("click", () =>
-      updateQty(item.name, -1),
-    );
-    el.querySelector(".btn-plus").addEventListener("click", () =>
-      updateQty(item.name, 1),
-    );
-    el.querySelector(".remove-btn").addEventListener("click", () =>
-      removeItem(item.name),
-    );
-    cartItems.appendChild(el);
-  });
-}
 
 document
   .getElementById("openCartBtn")
   .addEventListener("click", () => drawerOverlay.classList.add("open"));
-mobileCartBar.addEventListener("click", () =>
-  drawerOverlay.classList.add("open"),
-);
 document
   .getElementById("closeCartBtn")
   .addEventListener("click", () => drawerOverlay.classList.remove("open"));
@@ -724,75 +1203,22 @@ document.getElementById("clearCartBtn").addEventListener("click", () => {
   saveCart();
   renderCart();
 });
+
 document.getElementById("checkoutBtn").addEventListener("click", () => {
   if (cart.length === 0) return;
-
-  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-  const shipping = orderMethod === "delivery" ? DELIVERY_FEE : 0;
-  const total = subtotal + shipping;
-  const isDelivery = orderMethod === "delivery";
-
-  let msg = `Halo *Warteg Bahari Express*, saya ingin memesan:\n\n`;
-  const namaPemesan = customerName.value.trim();
-  const hpPemesan = customerPhone.value.trim();
-  if (namaPemesan) msg += `*Nama Pemesan:* ${namaPemesan}\n`;
-  if (hpPemesan) msg += `*No. HP/WA:* ${hpPemesan}\n`;
+  const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  let msg = `Halo *SideA Archive*, saya ingin memesan album CD:\n\n`;
   cart.forEach((item, idx) => {
-    msg += `${idx + 1}. ${item.name} (${item.qty}x) - ${formatRupiah(item.price * item.qty)}\n`;
+    msg += `${idx + 1}. ${item.title} - ${item.artist} (CD, ${item.year}) x${item.qty} - ${formatRupiah(item.price * item.qty)}\n`;
   });
-  msg += `\n*Metode:* ${isDelivery ? "Kirim ke Lokasi" : "Ambil di Toko (Gratis Ongkir)"}`;
-  if (isDelivery) {
-    const alamatFinal = (
-      cartDeliveryAddress.value || deliveryAddress.value
-    ).trim();
-    msg += `\n*Alamat:* ${alamatFinal || "Belum diisi"}`;
-    if (deliveryNote.value.trim())
-      msg += `\n*Patokan:* ${deliveryNote.value.trim()}`;
-  }
-  if (orderNotes.value.trim()) msg += `\n*Catatan:* ${orderNotes.value.trim()}`;
-  msg += `\n*Pembayaran:* ${paymentMethod.value}`;
-  msg += `\n*Subtotal:* ${formatRupiah(subtotal)}`;
-  msg += `\n*Ongkir:* ${shipping === 0 ? "Gratis" : formatRupiah(shipping)}`;
-  msg += `\n*Total Pembayaran:* ${formatRupiah(total)}`;
-
-  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
-  window.open(waUrl, "_blank", "noopener,noreferrer");
-
-  checkoutFeedback.textContent =
-    "Rincian pesanan siap dikirim melalui WhatsApp!";
-  checkoutFeedback.style.display = "block";
+  msg += `\n*Total:* ${formatRupiah(total)}`;
+  window.open(
+    `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,
+    "_blank",
+    "noopener,noreferrer",
+  );
 });
 
-// Event Filter & Pencarian
-searchInput.addEventListener("input", (e) => {
-  currentSearch = e.target.value.trim();
-  currentPage = 1;
-  renderMenu();
-});
-categoryFilter.addEventListener("change", (e) => {
-  currentCategory = e.target.value;
-  currentPage = 1;
-  renderMenu();
-});
-sortSelect.addEventListener("change", (e) => {
-  currentSort = e.target.value;
-  currentPage = 1;
-  renderMenu();
-});
-resetBtn.addEventListener("click", () => {
-  currentSearch = "";
-  currentCategory = "all";
-  currentSort = "default";
-  currentPage = 1;
-  searchInput.value = "";
-  categoryFilter.value = "all";
-  sortSelect.value = "default";
-  renderMenu();
-});
-
-// Inisialisasi
-updateStoreStatus();
-updatePaymentInfo();
-populateCategories();
-updateMethodUI();
-renderMenu();
+// Init
+renderProducts();
+renderCart();
